@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel='shortcut icon' type='image/x-icon' href='https://docs.geostandaarden.nl/media/Geonovum.ico' />
+        
+    <!-- VUL IN en kopieer section voor nieuwe slides -->
+    <title>-titel-van-de-presentatie-</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+    <!-- ToDo: Geonovum style van centrale plek -->
+    <link rel="stylesheet" href="css/huisstijl.css">
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- begin van de slides -->
+
+            <!-- Titel slide -->
+            <section class="gn-title" data-state="gn-state-title">
+                <img class="gn-title__logo" src="https://docs.geostandaarden.nl/media/Geonovum.svg" alt="Geonovum">
+                <div class="gn-title__grid">
+                    <div class="gn-title__text">
+                        <!-- Titel e.d. -->
+                        <p class="gn-kicker">-wat- &middot; -datum- &middot; -waar-Geonovum, Amersfoort-</p>
+                        <h1>-titel-</h1>
+                        <p class="gn-subtitle">-subtitel-</p>
+                        <p class="gn-tagline">Verkent, verbindt, verankert</p>
+                    </div>
+
+                    <!-- plaatje met alt voor visueel aantrekkelijkere slide -->
+                    <!-- <div class="gn-title__visual">
+                        <img src="images/`-plaatje-.png" alt="">
+                    </div> -->
+                    <p class="gn-note">-placeholder-plaatje-</p>
+                </div>
+            </section>
+
+            <!-- Slide voorbeelden om te dupliceren. 
+                 Tips: 
+                 - id's moeten uniek zijn
+                 - bij interne verwijzing (href) moet id voorkomen
+            -->
+
+            <!-- Keuze slide, href verwijst naar andere slide: start keuze -->
+            <section class="center" id="kies-tutorial">
+                <h3>-vraag-?</h3>
+                <div class="gn-choice">
+                    <a class="gn-choice__card" href="#/keuze-1-0">
+                        <h4>-titel-keuze-1-</h4>
+                        <p>-beschrijving-keuze-1-</p>
+                        <ul>
+                            <li>-keuze-1-onderdeel-1-</li>
+                            <li>-keuze-1-onderdeel-2-</li>
+                            <li>-keuze-1-onderdeel-3-</li>
+                        </ul>
+                    </a>
+                    <a class="gn-choice__card gn-choice__card--green" href="#/keuze-2-0">
+                        <h4>-titel-keuze-2-</h4>
+                        <p>-beschrijving-keuze-2-</p>
+                        <ul>
+                            <li>-keuze-2-onderdeel-1-</li>
+                            <li>-keuze-2-onderdeel-2-</li>
+                            <li>-keuze-2-onderdeel-3-</li>
+                        </ul>
+                    </a>
+                </div>
+            </section>
+
+            <!-- start keuze-1, eerste slide -->
+            <section class="center" id="keuze-1-0">
+                <h3>-titel-keuze-1-</h3>
+                <div class="container">
+                    <div class="col flex flex-center flex-col">
+                        <h5>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</h5>
+                    </div>
+            </section>
+
+            <!-- Slide met 2 kolommen (container+col) -->
+            <section class="center">
+                <div class="container">
+                    <div class="col">
+                        <h5>-kop-kolom-1-</h5>
+                        <ul>
+                            <li>-lijstje-element-1-</li>
+                            <li>-lijstje-element-2-</li>
+                            <li>-lijstje-element-3-etc-</li>
+                        </ul>
+                    </div>
+                    <div class="col">
+                        <h5>-kop-kolom-2-</h5>
+                        <ul>
+                            <li>-lijstje-element-1-</li>
+                            <li>-lijstje-element-2-</li>
+                            <li>-lijstje-element-3-etc-</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide veel tekst, links uitgelijnd (left) en geen marge (m-0) -->
+            <section>
+                <h3>-kop-</h3>
+                <p class="left m-0">-paragraaf-1-</p>
+
+                <p class="left m-0">-paragraaf-2-met-noot-<sup>*</sup></p>
+
+                <p class="left mr-3 small-text">-kleine-tekst-marge-rechts-3-</p>
+                
+                <p class="alert notice"><b>Let op/Tip: </b>-alert-notice-tekst-met-let-op-tip-</p>
+
+                <!-- syntax highlighting sql/bash -->
+                <pre><code class="language-sql">SELECT * FROM TABLE;</code></pre>
+
+                <pre><code class="language-bash">-cmd-tekst-</code></pre>
+
+                <p class="gn-note"><b>Hint: </b>-note-tekst-met-hint-voor-cmd-</p>
+
+                <p class="left m-0">-paragraaf-3-</p>
+
+                <p class="gn-footnote"><sup>*</sup> -voetnoot-</p>
+            </section>
+
+            <!-- 2 kolommen en boomstructuur via plaintext -->
+            <section>
+                <h3>-kop-</h3>
+                <pre><code class="language-plaintext">-boomstructuur-
+├── -eerste-
+├── -tweede-
+├── -derde-
+└── -vierde-</code></pre>
+
+                <div class="two-columns">
+                    <div>
+                        <ol>
+                            <li>-langere-tekst-1-</li>
+                            <li>-langere-tekst-2-</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</li>
+                            <li>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                            <li>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</li>
+                            <li>-langere-tekst-6-</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Keuze 2 startslide met achtergrondkleur -->
+            <section class="center gn-divider" id="keuze-2-0" data-background-color="#207AB3" data-state="gn-state-divider">
+                <h3>-kop-keuze-2-</h3>
+                <div class="left">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                    <ol>
+                        <li>-tekst-1-</li>
+                        <li>-tekst-2-</li>
+                        <li>-tekst-3-</li>
+                    </ol>
+                    <p>-paragraaf-</p>
+                </div>
+            </section>
+
+            <!-- Laatste slide -->
+            <section id="laatste">
+                <h3>-laatste-kop-</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <ul>
+                    <li>-tekst-1-</li>
+                    <li>-tekst-2-</li>
+                    <li>-tekst-3-</li>
+                </ul>
+            </section>
+
+            <!-- einde van de slides -->
+
+        </div>
+
+        <!-- footer met standaard layout -->
+        <div class="gn-footer" aria-hidden="true">
+            <img src="https://docs.geostandaarden.nl/media/Geonovum.svg" alt="Geonovum">
+            <span class="gn-footer__sep"></span>
+            <span>-titel- &middot; -datum-</span>
+            <span class="gn-footer__url">geonovum.nl</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+    <script src="plugins/copycode.js"></script>
+    <script>
+        Reveal.initialize({
+            autoSlide: 5000,
+            loop: true,
+            center: false,
+            hash: true,
+            slideNumber: 'c/t',
+            copycode: {
+                style: {
+                    copybg: "#207AB3",
+                    scale: 0.6,
+                },
+            },
+            plugins: [RevealMarkdown, RevealHighlight, RevealNotes, CopyCode]
+        });
+
+        // Zet de scrollbalk van een slide recht boven de navigatiepijltjes (< >).
+        // De slides worden geschaald, dus de afstand wordt bij elke resize opnieuw berekend.
+        function positionScrollbar() {
+            const slides = document.querySelector('.reveal .slides');
+            const controls = document.querySelector('.reveal .controls');
+            if (!slides || !controls) return;
+            const slidesRect = slides.getBoundingClientRect();
+            const controlsRect = controls.getBoundingClientRect();
+            const scale = Reveal.getScale() || 1;
+            const scrollbarWidth = 10; // ongeveer de breedte van een 'thin' scrollbalk
+            const controlsShift = 30;  // pijltjes staan 30px naar links (zie .reveal .controls in huisstijl.css)
+            const targetRight = controlsRect.left + controlsRect.width / 2 + controlsShift + scrollbarWidth / 2;
+            const extra = Math.max(0, (targetRight - slidesRect.right) / scale);
+            document.querySelector('.reveal').style.setProperty('--scroll-extra', extra + 'px');
+        }
+        Reveal.on('ready', positionScrollbar);
+        Reveal.on('resize', positionScrollbar);
+        if (Reveal.isReady()) positionScrollbar();
+    </script>
+</body>
+
+</html>
