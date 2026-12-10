@@ -7,7 +7,7 @@
     <link rel='shortcut icon' type='image/x-icon' href='https://docs.geostandaarden.nl/media/Geonovum.ico' />
         
     <!-- VUL IN en kopieer section voor nieuwe slides -->
-    <title>-titel-van-de-presentatie-</title>
+    <title>Kennissessie publicatieproces</title>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reset.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
@@ -31,16 +31,16 @@
                 <div class="gn-title__grid">
                     <div class="gn-title__text">
                         <!-- Titel e.d. -->
-                        <p class="gn-kicker">-wat- &middot; -datum- &middot; -waar-Geonovum, Amersfoort-</p>
-                        <h1>-titel-</h1>
-                        <p class="gn-subtitle">-subtitel-</p>
+                        <p class="gn-kicker">Kennissessie &middot; 15 december 2026 &middot; Geonovum, Amersfoort-</p>
+                        <h1>Kennissessie publicatieproces</h1>
+                        <p class="gn-subtitle">een ReSpec document maken, publiceren en beheren</p>
                         <p class="gn-tagline">Verkent, verbindt, verankert</p>
                     </div>
 
                     <!-- plaatje met alt voor visueel aantrekkelijkere slide -->
-                    <!-- <div class="gn-title__visual">
-                        <img src="images/`-plaatje-.png" alt="">
-                    </div> -->
+                    <div class="gn-title__visual">
+                        <img src="https://geonovum.github.io/handleiding-tooling/media/PublicatieInfrastructuurGeonovum.drawio.svg" alt="publicatie infrastructuur">
+                    </div>
                     <p class="gn-note">-placeholder-plaatje-</p>
                 </div>
             </section>
@@ -51,130 +51,51 @@
                  - bij interne verwijzing (href) moet id voorkomen
             -->
 
-            <!-- Keuze slide, href verwijst naar andere slide: start keuze -->
-            <section class="center" id="kies-tutorial">
-                <h3>-vraag-?</h3>
-                <div class="gn-choice">
-                    <a class="gn-choice__card" href="#/keuze-1-0">
-                        <h4>-titel-keuze-1-</h4>
-                        <p>-beschrijving-keuze-1-</p>
-                        <ul>
-                            <li>-keuze-1-onderdeel-1-</li>
-                            <li>-keuze-1-onderdeel-2-</li>
-                            <li>-keuze-1-onderdeel-3-</li>
-                        </ul>
-                    </a>
-                    <a class="gn-choice__card gn-choice__card--green" href="#/keuze-2-0">
-                        <h4>-titel-keuze-2-</h4>
-                        <p>-beschrijving-keuze-2-</p>
-                        <ul>
-                            <li>-keuze-2-onderdeel-1-</li>
-                            <li>-keuze-2-onderdeel-2-</li>
-                            <li>-keuze-2-onderdeel-3-</li>
-                        </ul>
-                    </a>
-                </div>
-            </section>
-
-            <!-- start keuze-1, eerste slide -->
-            <section class="center" id="keuze-1-0">
-                <h3>-titel-keuze-1-</h3>
+            <section class="center gn-divider" data-background-color="#207AB3" data-state="gn-state-divider">
+                <h3>Programma</h3>
                 <div class="container">
                     <div class="col flex flex-center flex-col">
-                        <h5>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</h5>
-                    </div>
-            </section>
-
-            <!-- Slide met 2 kolommen (container+col) -->
-            <section class="center">
-                <div class="container">
-                    <div class="col">
-                        <h5>-kop-kolom-1-</h5>
+                        <h5>Deel 1:</h5>
                         <ul>
-                            <li>-lijstje-element-1-</li>
-                            <li>-lijstje-element-2-</li>
-                            <li>-lijstje-element-3-etc-</li>
+                            <li>Inleiding (10 minuten)</li>
+                            <li>Uitleggen totaalplaatje in twee user stories:
+                                <ul>
+                                    <li>Wijzigen en publiceren van een bestaand document. (10 minuten)</li>
+                                    <li>Nieuw document vanaf nul (10 minuten)</li>
+                                </ul>
+                            </li>
+                            <li>Uitleggen techniek: (15 minuten)</li>
+                            <ul>
+                                <li>GitHub</li>
+                                <li>Markdown</li>
+                                <li>ReSpec</li>
+                            <li>Inleiding (10 minuten)</li>
+                            </ul>
+                        </ul>
+                        <h5>Pauze.<br/>Deel twee met hands-on:</h5>
+                        <ul>
+                            <li>beleid tav respec (handleiding) en publicatie naar docs</li>
+                            <li>voorbrengingsproces (uitgangspunt template+markdown)</li>
+                            <li>inrichting - hoofdelementen</li>
+                            <li>inrichting github</li>
+                            <li>template</li>
+                            <li>workflow actions</li>
+                            <li>bewerken en workflow actions</li>
+                            <li>publiceren en workflow actions</li>
+                            <li>docs (main/develop)</li>
+                            <li>..alternatief via word</li>
+                            <li>ToDo...</li>
                         </ul>
                     </div>
-                    <div class="col">
-                        <h5>-kop-kolom-2-</h5>
-                        <ul>
-                            <li>-lijstje-element-1-</li>
-                            <li>-lijstje-element-2-</li>
-                            <li>-lijstje-element-3-etc-</li>
-                        </ul>
-                    </div>
-                </div>
             </section>
-
-            <!-- Slide veel tekst, links uitgelijnd (left) en geen marge (m-0) -->
-            <section>
-                <h3>-kop-</h3>
-                <p class="left m-0">-paragraaf-1-</p>
-
-                <p class="left m-0">-paragraaf-2-met-noot-<sup>*</sup></p>
-
-                <p class="left mr-3 small-text">-kleine-tekst-marge-rechts-3-</p>
-                
-                <p class="alert notice"><b>Let op/Tip: </b>-alert-notice-tekst-met-let-op-tip-</p>
-
-                <!-- syntax highlighting sql/bash -->
-                <pre><code class="language-sql">SELECT * FROM TABLE;</code></pre>
-
-                <pre><code class="language-bash">-cmd-tekst-</code></pre>
-
-                <p class="gn-note"><b>Hint: </b>-note-tekst-met-hint-voor-cmd-</p>
-
-                <p class="left m-0">-paragraaf-3-</p>
-
-                <p class="gn-footnote"><sup>*</sup> -voetnoot-</p>
-            </section>
-
-            <!-- 2 kolommen en boomstructuur via plaintext -->
-            <section>
-                <h3>-kop-</h3>
-                <pre><code class="language-plaintext">-boomstructuur-
-├── -eerste-
-├── -tweede-
-├── -derde-
-└── -vierde-</code></pre>
-
-                <div class="two-columns">
-                    <div>
-                        <ol>
-                            <li>-langere-tekst-1-</li>
-                            <li>-langere-tekst-2-</li>
-                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</li>
-                            <li>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                            <li>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</li>
-                            <li>-langere-tekst-6-</li>
-                        </ol>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Keuze 2 startslide met achtergrondkleur -->
-            <section class="center gn-divider" id="keuze-2-0" data-background-color="#207AB3" data-state="gn-state-divider">
-                <h3>-kop-keuze-2-</h3>
-                <div class="left">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-                    <ol>
-                        <li>-tekst-1-</li>
-                        <li>-tekst-2-</li>
-                        <li>-tekst-3-</li>
-                    </ol>
-                    <p>-paragraaf-</p>
-                </div>
-            </section>
-
             <!-- Laatste slide -->
             <section id="laatste">
-                <h3>-laatste-kop-</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <h3>Afronding</h3>
+                <p>review</p>
                 <ul>
-                    <li>-tekst-1-</li>
-                    <li>-tekst-2-</li>
-                    <li>-tekst-3-</li>
+                    <li>Wat moeten we anders doen?</li>
+                    <li>Wat zo houden?</li>
+                    <li>?</li>
                 </ul>
             </section>
 
@@ -186,7 +107,7 @@
         <div class="gn-footer" aria-hidden="true">
             <img src="https://docs.geostandaarden.nl/media/Geonovum.svg" alt="Geonovum">
             <span class="gn-footer__sep"></span>
-            <span>-titel- &middot; -datum-</span>
+            <span>Kennissessie publicatieproces &middot; 15 december 2026</span>
             <span class="gn-footer__url">geonovum.nl</span>
         </div>
     </div>
@@ -198,8 +119,8 @@
     <script src="plugins/copycode.js"></script>
     <script>
         Reveal.initialize({
-            autoSlide: 5000,
-            loop: true,
+            //autoSlide: 5000,
+            //loop: true,
             center: false,
             hash: true,
             slideNumber: 'c/t',
