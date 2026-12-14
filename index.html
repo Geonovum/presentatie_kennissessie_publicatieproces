@@ -67,7 +67,7 @@
                             <li>Uitleggen totaalplaatje in twee user stories:
                                 <ul>
                                     <li>Wijzigen en publiceren van een bestaand document.</li>
-                                    <li>Nieuw document vanaf nul (10 minuten)</li>
+                                    <li>Nieuw document vanaf nul</li>
                                 </ul>
                             </li>
                         </ul>
@@ -95,7 +95,7 @@
                 <h3>Voorbrengingsproces</h3>
                 <img src="https://geonovum.github.io/handleiding-tooling/ReSpec/media/WorkflowReSpecGit.drawio.svg" alt="voorbrengingsproces">
             </section>
-            <section class="center">
+            <section class="center" style="min-width:200%; min-height:200%;">
                 <h3>ReSpec-onderdelen</h3>
                 <iframe data-src="https://geonovum.github.io/handleiding-tooling/ReSpec/ReSpec-onderdelen/"></iframe>
             </section>
@@ -142,6 +142,8 @@
         Reveal.initialize({
             //autoSlide: 5000,
             //loop: true,
+            viewDistance: 3,
+            preloadIframes: true,
             center: false,
             hash: true,
             slideNumber: 'c/t',
