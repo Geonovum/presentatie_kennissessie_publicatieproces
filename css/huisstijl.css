@@ -404,7 +404,7 @@ body {
 
 
 /* =========================
-   MARGINS
+   MARGINS en beperken grootte
    ========================= */
 
 .m-0 {
@@ -413,6 +413,19 @@ body {
 
 .mr-3 {
     margin-right: 0.75rem !important;
+}
+
+.wh60 {
+    max-height: 60%;
+    max-width: 60%;
+}
+.wh70 {
+    max-height: 70%;
+    max-width: 70%;
+}
+.wh80 {
+    max-height: 80%;
+    max-width: 80%;
 }
 
 
@@ -680,7 +693,7 @@ pre.code-wrapper {
 iframe {
     min-width: 100%; 
     min-height: 80%;
- }
+}
 
 /* =========================
    SCROLLEN BINNEN EEN DIA
