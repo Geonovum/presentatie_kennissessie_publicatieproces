@@ -100,23 +100,67 @@
                 </ul>
             </section>
 
-            <section class="center">
-                <h3>Zo doen wij dat:</h3>
-                <ul>
-                    <li><b><a href="https://docs.geostandaarden.nl" target="_blank">docs.geostandaarden.nl</a></b> een stabiele plek (database) waarop documenten staan.</li>
-                    <li><b><a href="https://respec.org/docs/" target="_blank">ReSpec</a></b> een raamwerk dat ook door het W3C wordt gebruikt voor het publiceren van standaarden.</li>
-                    <li><b><a href="https://github.com/Geonovum/" target="_blank">GitHub</a></b>: een breed ondersteund platform voor het geversioneerd beheren van broncode en documenten</li>
-                </ul>
-            </section>
-
             <!--programmaonderdelen-->
             <section class="center">
-                <img src="https://geonovum.github.io/handleiding-tooling/ReSpec/media/WorkflowReSpecGit.drawio.svg" alt="voorbrengingsproces">
+                <h3>Zo doen wij dat</h3>
+                <ul>
+                    <li><b><a href="https://docs.geostandaarden.nl" target="_blank">docs.geostandaarden.nl</a></b> een stabiele plek (database) waarop documenten staan.
+                        <ul>
+                            <li>Neem een kijkje op <a href="https://docs.geostandaarden.nl" target="_blank">docs.geostandaarden.nl</a></li>
+                            <li>Open een 'Laatste versie' document, bijvoorbeeld <a href="https://docs.geostandaarden.nl/3d/hr-3d-standaarden/" target="_blank">Laatste versie: hr-3d-standaarden</a></a></li>
+                            <li>Kijk wat er gebeurd als je naar 'Deze versie', 'Vorige versie', 'Laatst gepubliceerde versie' of 'Laatste werkversie' gaat</li>
+                        </ul>
+                    </li>
+                    <li><b><a href="https://respec.org/docs/" target="_blank">ReSpec</a></b> een raamwerk dat ook door het W3C wordt gebruikt voor het publiceren van standaarden.
+                        <div class="container">
+                            <div class="flex-col">
+                                <img class="img-small" src="./images/document-config.png" alt="document configuration options">
+                            </div>
+                            <div class="flex-col">
+                                <ul>
+                                    <li>Geonovum gebruikt de door <a href="https://github.com/Logius-standaarden/respec/wiki" target="_blank">Logius beheerde versie (wiki)</a>.</li>
+                                    <li>De 'Document configuration options' worden vanuit een ReSpec-document beheerd (in de config.js).</li>
+                                    <li>ReSpec-document (GitHub-repository) vanuit ReSpec-template (door GitHub-admins, óf vanuit beheerportaal) aanmaken</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li><b><a href="https://github.com/Geonovum/" target="_blank">GitHub</a></b>: een breed ondersteund platform voor het geversioneerd beheren van broncode en documenten in repositories (<a href="https://geonovum.github.io/handleiding-tooling/GitHub/GitHub-Inleiding/" target="_blank">handleiding-tooling - GitHub-inleiding</a>)
+                        <ul>
+                            <li>Versies van documenten worden 'op elkaar' gestapeld in de repository</li>
+                            <li>Bij publicatie wordt een 'release' met (versie) 'tag' gemaakt zodat de bron van de release vindbaar is</li>
+                        </ul>
+                    </li>
+                </ul>
             </section>
             <section class="center">
-                <h3>ReSpec workflow</h3>
-                <img src="https://geonovum.github.io/handleiding-tooling/media/WorkflowPublicatieProces.drawio.svg" alt="8 stappen respec workflow">
+                <h3>Zo werkt het, ReSpec workflow</h3>
+                <!-- svg has tooltips, as object -->
+                <object data="https://geonovum.github.io/handleiding-tooling/media/WorkflowPublicatieProces.drawio.svg"
+                    type="image/svg+xml">
+                </object>
+                <ol>
+                    <li>Gebruiker begint een repository via <b>'Use this template'</b> bij template repository<br/><span class="gn-note">(via iemand die rechten heeft, +github pages +github-team, of vanuit beheerportaal)</span>
+                    </li>
+                    <li>Het ReSpec document (informatiemodel of ander) wordt bijgewerkt in de repo via <b>commits</b></li>
+                    <li>Via een github-action wordt bij een commit (+push) automatisch een <b>werkversie</b> getoond op github pages (Geonovum.github.io/reponaam)<span class="gn-note">(met status wa=Werkversie)</span></li>
+                    <li><i>Na omzetting status</i> wordt bij een '<b>git release</b> +optie <b>test</b>' een release (met <b>tag</b>) gedaan naar de Test Branche (<i>develop</i>) van git-repository: docs.geostandaarden.nl</li>
+                    <li>Bij een <b>'git release'</b> wordt met een github-action een pull request (PR) gemaakt voor de Release Branch (main) van git-repository: docs.geostandaarden.nl</li>
+                    <li>Als een beheerder de PR <b>goedkeurt</b>, dan wordt het document toegevoegd aan de Release Branch van git-repository: docs.geostandaarden.nl<span class="gn-note">(NB: Zet status terug naar wv...)</span></li>
+                    <li>De Test Branch wordt automatisch <b>gemirrord</b> naar de website test.docs.geostandaarden.nl</li>
+                    <li>De Release Branch wordt automatisch <b>gemirrord</b> naar de website docs.geostandaarden.nl</li>
+                </ol>
             </section>            
+
+            <section class="center">
+                <h3>ReSpec template <span class="small-text"><a href="https://github.com/Geonovum/NL-ReSpec-template" target="_blank">(GitHub)</a></span></h3>
+                <img src="./images/NL-ReSpec-template.png" alt="NL-ReSpec-template">
+            </section>            
+
+            <section class="center">
+                <h3>Voortbrengingsproces</h3>
+                <img src="https://geonovum.github.io/handleiding-tooling/ReSpec/media/WorkflowReSpecGit.drawio.svg" alt="voorbrengingsproces">
+            </section>
             <section class="center">
                 <h3>ReSpec-onderdelen</h3>
                 <ul>
@@ -138,6 +182,7 @@
                 </ul>
                 <iframe data-src="https://geonovum.github.io/handleiding-tooling/ReSpec/ReSpec-publiceren/"></iframe>
             </section>
+
             <section class="center">
                 <div class="container">
                     <div class="col">
@@ -147,7 +192,7 @@
                         </ul>
                     </div>
                     <div class="col">
-                        <img src="./NL-ReSpec-template.png" alt="NL-ReSpec-template">
+                        <img src="./images/NL-ReSpec-template.png" alt="NL-ReSpec-template">
                     </div>
                 </div>
             </section>            
@@ -160,7 +205,7 @@
                         </ul>
                     </div>
                     <div class="col">
-                        <img src="./workflow-checks.png" alt="workflow-checks summary">
+                        <img src="./images/workflow-checks.png" alt="workflow-checks summary">
                     </div>
                 </div>
             </section>
@@ -173,7 +218,7 @@
                         </ul>
                     </div>
                     <div class="col">
-                        <img src="./init-leegdocument.png" alt="workflow-checks summary">
+                        <img src="./images/init-leegdocument.png" alt="workflow-checks summary">
                     </div>
                 </div>
             </section>

@@ -369,6 +369,7 @@ body {
    AFBEELDINGEN
    ========================= */
 
+.reveal object,
 .reveal img {
     border-radius: 0;
     border: 1px solid var(--border);
@@ -673,9 +674,12 @@ pre.code-wrapper {
     color: var(--white);
 }
 
- iframe{
-    min-width:100%; 
-    min-height:100%;
+/* =========================
+   Voor EMBED andere pagina (niet github)
+   ========================= */
+iframe {
+    min-width: 100%; 
+    min-height: 80%;
  }
 
 /* =========================
